@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\ClientApps\\",
+  "WorkspaceRootPath": "E:\\NetServices12\\FinalProject\\FinalProjectLB\\ClientApps\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{613A1D91-989A-4D04-8C61-3C60AF99CA39}|ConsoleClientApp\\ConsoleClientApp.csproj|c:\\users\\user\\source\\repos\\clientapps\\consoleclientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{613A1D91-989A-4D04-8C61-3C60AF99CA39}|ConsoleClientApp\\ConsoleClientApp.csproj|e:\\netservices12\\finalproject\\finalprojectlb\\clientapps\\consoleclientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{613A1D91-989A-4D04-8C61-3C60AF99CA39}|ConsoleClientApp\\ConsoleClientApp.csproj|solutionrelative:consoleclientapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ClientApps\\ConsoleClientApp\\Program.cs",
+              "DocumentMoniker": "E:\\NetServices12\\FinalProject\\FinalProjectLB\\ClientApps\\ConsoleClientApp\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleClientApp\\Program.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\ClientApps\\ConsoleClientApp\\Program.cs",
+              "ToolTip": "E:\\NetServices12\\FinalProject\\FinalProjectLB\\ClientApps\\ConsoleClientApp\\Program.cs",
               "RelativeToolTip": "ConsoleClientApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T12:07:39.096Z",
               "EditorCaption": ""

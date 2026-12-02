@@ -1,6 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\FinalProjectLB",
+    "\\FinalProjectLB\\ClientApps",
+    "\\FinalProjectLB\\ClientApps\\ConsoleClientApp"
   ],
+  "SelectedNode": "\\FinalProjectLB\\ClientApps\\ConsoleClientApp\\Program.cs",
   "PreviewInSolutionExplorer": false
 }
