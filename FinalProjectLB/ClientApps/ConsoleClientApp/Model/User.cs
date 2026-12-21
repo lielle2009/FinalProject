@@ -1,52 +1,27 @@
-﻿using Model;
-using System;
-using System.Collections.Generic;
-using System.Data;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System;
 
 namespace Model
 {
     public class User : BaseEntity
     {
-        private string username;
-        private string passwordHash;
-        private Role role;   
-        private Person person; 
-        private bool isActive = true;
+        private string fname;
+        private string lname;
+        private string email;
+        private string password;
+        private string phone;
+        private Role role;   // הכלה של אובייקט במקום מפתח זר
+        private DateTime registerDate;
+        public string Fname { get => fname; set => fname = value; }
+        public string Lname { get => lname; set => lname = value; }
+        public string Email { get => email; set => email = value; }
+        public string Password { get => password; set => password = value; }
+        public string Phone { get => phone; set => phone = value; }
+        public Role Role { get => role; set => role = value; }
+        public DateTime RegisterDate { get => registerDate; set => registerDate = value; }
 
-        public string Username
-        {
-            get { return username; }
-            set { username = value; }
-        }
-
-        public string PasswordHash
-        {
-            get { return passwordHash; }
-            set { passwordHash = value; }
-        }
-
-        public Role Role
-        {
-            get { return role; }
-            set { role = value; }
-        }
-
-        public Person Person
-        {
-            get { return person; }
-            set { person = value; }
-        }
-
-        public bool IsActive
-        {
-            get { return isActive; }
-            set { isActive = value; }
-        }
-
-        public User() { }
+        // מאפיינים חישוביים (ללא עמודה בטבלה)
+        public string FullName => $"{Fname} {Lname}";
+        public bool IsAdmin => Role != null && Role.Name == "Admin";
+        public bool IsOrganization => Role != null && Role.Name == "Organization";
     }
 }
-
